@@ -73,6 +73,7 @@ one accent per port:
 | `mistpine.swaylock` | `purple` `#8c84b4`       |
 | `mistpine.polybar`  | `yellow` `#c2a55b`       |
 | `mistpine.vscode`   | `brightYellow` `#dcc27e` |
+| `mistpine.chrome`   | `blue` `#6f8fa8`         |
 | `mistpine.wezterm`  | `brightPurple` `#b8a8c6` |
 | `mistpine.tmux`     | `brightCyan` `#86bcb6`   |
 
