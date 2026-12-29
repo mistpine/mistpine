@@ -74,6 +74,7 @@ one accent per port:
 | `mistpine.polybar`  | `yellow` `#c2a55b`       |
 | `mistpine.vscode`   | `brightYellow` `#dcc27e` |
 | `mistpine.chrome`   | `blue` `#6f8fa8`         |
+| `mistpine.firefox`  | `red` `#be7356`          |
 | `mistpine.wezterm`  | `brightPurple` `#b8a8c6` |
 | `mistpine.tmux`     | `brightCyan` `#86bcb6`   |
 
